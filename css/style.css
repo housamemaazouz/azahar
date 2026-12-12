@@ -46,6 +46,9 @@ body {
 
 img, svg { max-width: 100%; }
 
+/* generated bottle artwork must follow its container, not its width/height attributes */
+svg.bottle-art { display: block; width: 100%; height: auto; }
+
 a { color: inherit; text-decoration: none; }
 
 h1, h2, h3, h4 {
@@ -746,6 +749,8 @@ p { margin: 0 0 1em; }
 
 @media (max-width: 640px) {
   body { font-size: 15px; }
+  .topbar__label { display: none; }
+  .topbar { height: 58px; }
   .grid-3, .grid-2, .journal-grid { grid-template-columns: 1fr; }
   .journal-grid .jcard:first-child { grid-column: span 1; }
   .field-row { grid-template-columns: 1fr; }
@@ -777,7 +782,7 @@ p { margin: 0 0 1em; }
 
 @media (max-width: 991px) {
   .hero__badge { display: none; }
+  .hero__art { flex-direction: column; align-items: center; margin-bottom: 8px; }
   .hero__caption { position: static; display: block; margin-top: 14px; text-align: center; }
-  .hero__art { margin-bottom: 8px; }
   .hero__kicker { flex-wrap: wrap; gap: 10px; }
-                                                                                                                                                                                     }
+}
