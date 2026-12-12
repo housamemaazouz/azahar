@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AZAHAR — Maison de parfum, Casablanca</title>
+  <meta name="description" content="AZAHAR is a small perfume house in Casablanca. Twelve perfumes made slowly, sold mostly as samples.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%2316130f%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Georgia,serif%27 font-size=%2717%27 fill=%27%23c9a26b%27 text-anchor=%27middle%27%3EA%3C/text%3E%3C/svg%3E">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<div id="main">
+  <div class="page page--flush">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="hero__kicker">Spring 2026 · Harvest in the Oum Er-Rbia valley</p>
+        <h1>Perfume from the<br>edge of the<br><em>Atlantic.</em></h1>
+        <p class="hero__lede">
+          A small house in Casablanca. Twelve perfumes, made in quantities the groves can
+          actually give us — orange blossom picked at dawn, Atlas cedar bought by the plank.
+        </p>
+        <div class="hero__actions">
+          <a class="btn-ink" href="collection.html">Explore the collection</a>
+          <a class="link-underline" href="product.html?id=zahra">The signature, Zahra</a>
+        </div>
+        <div class="hero__meta">
+          <div><span>Perfumes</span><strong>Twelve</strong></div>
+          <div><span>Since</span><strong>2016</strong></div>
+          <div><span>Samples</span><strong>Five for 90 DH</strong></div>
+        </div>
+      </div>
+      <div class="hero__art">
+        <div class="hero__bottle" id="heroBottle"></div>
+        <div class="hero__badge">
+          <strong>Eau de parfum</strong>
+          <span>Nº 01 · Zahra</span>
+          <span>50 ml</span>
+        </div>
+        <span class="hero__caption">Orange blossom absolute · fig leaf · white musk</span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack"></div>
+    </div>
+
+    <!-- ============ COLLECTIONS ============ -->
+    <section class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">The house</p>
+          <h2>Three families, one climate</h2>
+          <p>Everything we make comes out of the same three raw-material problems: flowers that
+            spoil, wood that has to dry, and resin that never quite behaves.</p>
+        </div>
+        <a class="link-underline section-head__link" href="collection.html">All twelve perfumes</a>
+      </div>
+      <div class="triptych reveal" id="collectionTriptych"></div>
+    </section>
+
+    <!-- ============ SIGNATURE ============ -->
+    <section class="section section--bone">
+      <div class="split">
+        <div class="split__media reveal" id="signatureBottle"></div>
+        <div class="split__body reveal">
+          <p class="eyebrow">The signature · Nº 01</p>
+          <h2>Zahra</h2>
+          <p class="serif-i" style="color:var(--gold);font-size:1.15rem;margin-bottom:14px">A courtyard at 7 a.m.</p>
+          <p>Our first perfume and still the one people recognise across a room. Orange blossom
+            absolute that keeps the green of the branch instead of turning sweet, with fig leaf
+            and a dry cedar base.</p>
+          <div class="notes-row">
+            <span>Neroli</span><span>Orange blossom</span><span>Fig leaf</span><span>White musk</span>
+          </div>
+          <div class="hero__actions">
+            <a class="btn-ink" href="product.html?id=zahra">View Zahra — 980 DH</a>
+            <a class="link-underline" href="collection.html?family=fleurs">Les Fleurs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED ============ -->
+    <section class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Selection</p>
+          <h2>Worn most this month</h2>
+          <p>Three perfumes that the boutique cannot keep on the table.</p>
+        </div>
+        <a class="link-underline section-head__link" href="collection.html">Shop all</a>
+      </div>
+      <div class="grid-3" id="featuredGrid"></div>
+    </section>
+
+    <!-- ============ QUOTE ============ -->
+    <section class="section section--ink">
+      <div class="quote reveal">
+        <blockquote>“We would rather make less and say so than sell a story about a tree we
+          cannot replace.”</blockquote>
+        <cite>Yasmine B., founder — on why Oud Noir is a reconstruction</cite>
+      </div>
+    </section>
+
+    <!-- ============ JOURNAL ============ -->
+    <section class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Journal</p>
+          <h2>Notes from the atelier</h2>
+          <p>Field notes, materials, and the occasional argument about oud.</p>
+        </div>
+        <a class="link-underline section-head__link" href="journal.html">All notes</a>
+      </div>
+      <div class="journal-grid" id="journalPreview"></div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="section section--bone section--tight">
+      <div class="split">
+        <div class="reveal">
+          <p class="eyebrow">Correspondence</p>
+          <h2 style="font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:14px">Six letters a year. No offers.</h2>
+          <p class="muted" style="max-width:44ch">Harvest dates, new releases, and what we got wrong. Nothing else.</p>
+        </div>
+        <form class="reveal" data-newsletter style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+          <div class="field-inline" style="flex:1;min-width:240px">
+            <input type="email" placeholder="your@email.com" required aria-label="Email">
+          </div>
+          <button class="btn-ink" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</div>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const zahra = PRODUCTS.find(p => p.id === "zahra");
+    document.getElementById("heroBottle").innerHTML = bottleSVG(zahra, { w: 560, h: 700, plate: false });
+    document.getElementById("signatureBottle").innerHTML = bottleSVG(zahra, { w: 560, h: 700, variant: 2, plate: false });
+
+    document.getElementById("marqueeTrack").innerHTML = [...PRESS, ...PRESS]
+      .map(q => `<span>${esc(q)}</span>`).join("");
+
+    document.getElementById("collectionTriptych").innerHTML = COLLECTIONS.map(c => `
+      <a class="tcard" href="collection.html?family=${c.key}">
+        <div class="tcard__art">${tcardArt(c)}<span class="tcard__num">${c.kicker}</span></div>
+        <div class="tcard__body">
+          <h3>${c.name}</h3>
+          <p>${esc(c.line)}</p>
+          <span class="link-underline">${PRODUCTS.filter(p => p.collection === c.key).length} perfumes</span>
+        </div>
+      </a>`).join("");
+
+    const featured = ["zahra", "nuage-de-safran", "dar-el-bahr"].map(id => PRODUCTS.find(p => p.id === id));
+    document.getElementById("featuredGrid").innerHTML = featured.map((p, i) => productCard(p, i)).join("");
+
+    document.getElementById("journalPreview").innerHTML = JOURNAL.slice(0, 3).map((a, i) => journalCard(a, i)).join("");
+
+    // collection tile artwork — three bottles on a plinth
+    function tcardArt(c) {
+      const id = "tc-" + c.key;
+      const bottle = (x, w, h, tint) => `
+        <g transform="translate(${x} ${250 - h})">
+          <rect x="${w/2 - 13}" y="0" width="26" height="20" rx="2" fill="#1D1A15" opacity=".82"/>
+          <rect x="${w/2 - 9}" y="20" width="18" height="9" fill="#fff" opacity=".55"/>
+          <rect x="0" y="29" width="${w}" height="${h - 29}" rx="5" fill="#FBF8F2" fill-opacity=".72"/>
+          <rect x="4" y="${29 + (h - 29) * 0.32}" width="${w - 8}" height="${(h - 29) * 0.68 - 6}" rx="3" fill="${tint}"/>
+          <rect x="8" y="${29 + (h - 29) * 0.5}" width="${w - 16}" height="20" fill="#FBF8F2" opacity=".62"/>
+          <rect x="0" y="29" width="${w}" height="${h - 29}" rx="5" fill="none" stroke="#fff" stroke-opacity=".7"/>
+        </g>`;
+      return `<svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <defs><radialGradient id="${id}" cx="42%" cy="26%">
+          <stop offset="0" stop-color="${c.color}"/>
+          <stop offset="62%" stop-color="${c.color}" stop-opacity=".72"/>
+          <stop offset="100%" stop-color="${c.tint}" stop-opacity=".45"/>
+        </radialGradient>
+        <filter id="${id}-sh"><feGaussianBlur stdDeviation="9"/></filter>
+        </defs>
+        <rect width="600" height="340" fill="url(#${id})"/>
+        <ellipse cx="300" cy="262" rx="200" ry="22" fill="#2A241C" opacity=".16" filter="url(#${id}-sh)"/>
+        <rect x="60" y="248" width="480" height="14" fill="#2A241C" opacity=".1"/>
+        ${bottle(148, 62, 116, c.tint)}
+        ${bottle(268, 74, 152, c.tint)}
+        ${bottle(398, 56, 104, c.tint)}
+      </svg>`;
+    }
+
+    wireReveal();
+  });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
